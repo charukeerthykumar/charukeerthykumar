@@ -51,7 +51,7 @@
 
 **Tech Stack:** React, TypeScript, Tailwind CSS, Node.js, Express.js, MongoDB, Python, FastAPI, YOLOv8, OpenCV, PyTorch.
 
-### 🍔 FoodieHub
+### 🍔 [FoodieHub](https://github.com/charukeerthykumar/FOODIEHUB)
 **Food Ordering and Restaurant Management Platform**
 
 - Engineered a full-stack ordering workflow using Java Servlets, JSP, JDBC and MySQL.
@@ -60,7 +60,7 @@
 
 **Tech Stack:** Java, Servlets, JSP, JDBC, MySQL, HTML, CSS, JavaScript, Maven, Apache Tomcat.
 
-### 🌾 KisanMitra AI
+### 🌾 [KisanMitra AI](https://github.com/charukeerthykumar/KrishiMitra-Crop-and-fertilizer-prediction)
 **Crop and Fertilizer Recommendation System**
 
 - Developed a recommendation workflow using soil and climate parameters such as NPK, pH, temperature, humidity and rainfall.
@@ -68,7 +68,7 @@
 
 **Tech Stack:** React, Python, FastAPI, MongoDB, Scikit-learn, Random Forest.
 
-### 🎮 MindTrap
+### 🎮 [MindTrap](https://github.com/charukeerthykumar/MIND-TRAP)
 **The AI Escape Challenge**
 
 - Built a browser-based maze game with procedural maze generation.
@@ -77,7 +77,6 @@
 
 **Tech Stack:** HTML5, Canvas 2D, CSS3, JavaScript, Web Audio API, LocalStorage, Node.js.
 
----
 
 ## 📚 Core Computer Science Subjects
 
