@@ -105,4 +105,8 @@
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=charukeerthykumar&layout=compact&theme=tokyonight)
 
+## 🔥 Contribution Streak
+
+![GitHub Streak](https://streak-stats.demolab.com?user=charukeerthykumar&theme=tokyonight)
+
 ⭐ *Always learning, building and exploring new technologies!*
