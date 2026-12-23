@@ -90,14 +90,15 @@
 - Ethical Hacking
 
 ---
-
 ## 🤝 Connect With Me
 
-- 📧 Email: charukeerthy@gmail.com
-- 💼 LinkedIn: [Charukeerthy K](https://www.linkedin.com/in/charukeerthykumar/)
-- 🐙 GitHub: [@charukeerthykumar](https://github.com/charukeerthykumar)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/charukeerthykumar/)
 
----
+[![Email](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:charukeerthy@gmail.com)
+
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/charukeerthykumar)
+
+
 ## 📊 GitHub Stats
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=charukeerthykumar&show_icons=true&theme=tokyonight)
