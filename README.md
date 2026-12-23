@@ -99,5 +99,10 @@
 - 🐙 GitHub: [@charukeerthykumar](https://github.com/charukeerthykumar)
 
 ---
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=charukeerthykumar&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=charukeerthykumar&layout=compact&theme=tokyonight)
 
 ⭐ *Always learning, building and exploring new technologies!*
