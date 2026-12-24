@@ -77,18 +77,6 @@
 
 **Tech Stack:** HTML5, Canvas 2D, CSS3, JavaScript, Web Audio API, LocalStorage, Node.js.
 
-
-## 📚 Core Computer Science Subjects
-
-- Data Structures and Algorithms
-- Object-Oriented Programming
-- Database Management Systems
-- Operating Systems
-- Computer Networks
-- Artificial Intelligence
-- Image Processing and Computer Vision
-- Ethical Hacking
-
 ---
 ## 🤝 Connect With Me
 
